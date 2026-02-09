@@ -18,5 +18,9 @@ class Emp(db.Model):
     eid = db.Column(db.Integer, primary_key=True)
     ename = db.Column(db.String(128))
 
+class Manager(db.Model):
+    mid = db.Column(db.Integer, primary_key=True)
+    mname = db.Column(db.String(128))
+
 if __name__ == "__main__":
     app.run(debug=True)
